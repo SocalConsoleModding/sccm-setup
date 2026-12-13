@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "setup_version": "FW23.5.0 R4",
-  "target_firmware": "23.5.0",
-  "revision": 4,
-  "generated_at": "2026-11-12T00:52:02+00:00",
-  "release_note": "fixed DBI translation issue",
+  "setup_version": "FW23.6.0 R1",
+  "target_firmware": "23.6.0",
+  "revision": 1,
+  "generated_at": "2026-12-13T17:24:08+00:00",
+  "release_note": "update for 23.6.0",
   "apps": [
     {
       "id": "atmosphere",
@@ -690,6 +690,7 @@
     ".git/objects/3a/cc620825e722061fc7c466cd40ecf357db67de",
     ".git/objects/3a/fe022690e00b0cb383f2939939a01f0545b5e3",
     ".git/objects/3d/1453a5855b1a50c90aaf410bd28328c2715ed7",
+    ".git/objects/3d/93d0c3263326605d1076fb6015a62bf8334762",
     ".git/objects/3d/f37a1100706b56976c91a3c69ba34ad764b6d6",
     ".git/objects/3e/30df2aeb9b8298de1e6fb1cee040e0797c1bcc",
     ".git/objects/3e/d47868721e9c28ae2bc864a9fa1aa1f23f9139",
@@ -715,6 +716,7 @@
     ".git/objects/45/73f5be51816626c67e80b20810f6f4cdd3f8b6",
     ".git/objects/46/1299a1e2345ab0a87fd72841df9faac508f5c0",
     ".git/objects/46/ef8380a30e23e8c141691cf2c811fab1a80ab4",
+    ".git/objects/47/8d8c1d3ea5668c778236e612b4b0d802dc5c53",
     ".git/objects/47/d344297a5118d3326ca7f661c0cda1c68850fd",
     ".git/objects/47/f9a22c8ff4a0f83bd4a079c47d2b446a6381ff",
     ".git/objects/47/fba425d54ae6335ee62af292e3423f3eca10e1",
@@ -817,6 +819,7 @@
     ".git/objects/78/7bd459fc740b9947b7294cbdcef69d0421e509",
     ".git/objects/79/5cdd06a1a2f9809b7cd703ce1dd229fcd56b98",
     ".git/objects/7a/0eca360c6a222eebc79e820fe71e0830229188",
+    ".git/objects/7a/82e04dd5020af1c5c1ed8d8c5a4cc2f065bb6e",
     ".git/objects/7a/9ee2b3ca30097a341c83041b733b6cf9d8d58e",
     ".git/objects/7a/a10ecb3d4a067105f6d6904cf7a51c30b737b1",
     ".git/objects/7b/ac062215dae714a24f05cfd5805582f7e10e36",
@@ -833,6 +836,7 @@
     ".git/objects/7f/351e9a4ad451a235e1ca9b53dee5d963372d0a",
     ".git/objects/7f/a1fce5765b1c06b6ee34b90ba9defa2fe0f6f7",
     ".git/objects/80/390591a2ff686e1c60d3267c2fe26b36daa4fe",
+    ".git/objects/80/80dd7f1586ed4d8bba74c268e70f17edaa8480",
     ".git/objects/80/83f07e50c5a6eee5ef03ec3cfc4d733bf826d9",
     ".git/objects/80/e029316f02e5a8f891938e129485ddac288302",
     ".git/objects/81/b6c849e0e5f6faa5500591f1be77ce0a23334f",
@@ -841,6 +845,7 @@
     ".git/objects/83/30463729dc167e95af319a1a4c553547666214",
     ".git/objects/83/8fcf5d9373d3f81cff8664c20a71730df9aac7",
     ".git/objects/84/236ead57c0be3ba8a68e1ee184573d47123bbc",
+    ".git/objects/85/3d6426d493cc7b5e68b9ac085e6b24651462ca",
     ".git/objects/85/8278a6e2fadb85260556c087abc75fad18e575",
     ".git/objects/86/79fac16517e984df8806c26ddf75db62956ac4",
     ".git/objects/87/0749e972465d0995c49db933e21c066cfb2fd3",
@@ -933,6 +938,7 @@
     ".git/objects/a7/0143feafbbd64907bda35aced3d7a767a90c54",
     ".git/objects/a7/48f7c75e5352b0c352f0b665a162ac41b9f0f7",
     ".git/objects/a7/6972b47d1bbad651e69c441dcea4cd0b8ca2e5",
+    ".git/objects/a7/6bdcd90c10a04b6b947a73d62f76164ee8cc75",
     ".git/objects/a7/e6854d2221390ec3585a1d53c52fa0c827353a",
     ".git/objects/a8/e17cc573656c1804a77d2df3a6cdd7bc614941",
     ".git/objects/a9/42f78c0ff7a4303ffefe60da18a3cc92b874ab",
@@ -1021,6 +1027,7 @@
     ".git/objects/ce/add39a3b67c2ed53d3e48eab5f6913b65c8bf7",
     ".git/objects/ce/b5f9be81a1ed8542a5914874f1b0ce7947ba4f",
     ".git/objects/cf/90e3c368491d7efa7c9715e872ee52a8f8524e",
+    ".git/objects/d0/2f96002dbb0ef03f3975ed6de0db959ef689f5",
     ".git/objects/d0/7cd7c0c974b3a95c87e3c6ec52bd88323836ff",
     ".git/objects/d1/0e01affb2718d514b4c35620e90d0f2b390638",
     ".git/objects/d1/2fa20364e323d5bd24425c347ed8541b396649",
@@ -1162,6 +1169,7 @@
     ".git/refs/tags/FW23.0.1-R8",
     ".git/refs/tags/FW23.5.0-R1",
     ".git/refs/tags/FW23.5.0-R2",
+    ".git/refs/tags/FW23.5.0-R4",
     ".gitignore",
     "AAA-NSPS/DBI English [01f394532d0e0000].nsp",
     "AAA-NSPS/aaa-nx-hbmenu [0156f6cc23220000].nsp",
@@ -1801,8 +1809,8 @@
     "update.bin"
   ],
   "scan_stats": {
-    "total_files_on_disk": 4218,
-    "included_files": 1426,
+    "total_files_on_disk": 4226,
+    "included_files": 1434,
     "excluded_files": 2792,
     "excluded_by_category": {
       "os-cruft": 5,
@@ -1834,6 +1842,6 @@
       "atmosphere/erpt_reports/3e55896d-ed88-be4e-54ac-0f248f4654d5"
     ],
     "detected_apps": 28,
-    "untagged_files": 1250
+    "untagged_files": 1258
   }
 }
