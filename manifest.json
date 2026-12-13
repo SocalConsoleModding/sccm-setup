@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "setup_version": "FW23.6.0 R1",
+  "setup_version": "FW23.6.0 R2",
   "target_firmware": "23.6.0",
-  "revision": 1,
-  "generated_at": "2026-12-13T17:24:49+00:00",
+  "revision": 2,
+  "generated_at": "2026-12-13T17:25:02+00:00",
   "release_note": "update for 23.6.0",
   "apps": [
     {

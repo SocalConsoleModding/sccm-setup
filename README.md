@@ -1,7 +1,7 @@
-# SCCM Setup FW23.6.0 R1
+# SCCM Setup FW23.6.0 R2
 
 Curated Nintendo Switch SD card setup from [So-Cal Console Modding](https://socalconsolemodding.com).
-Target firmware: **23.6.0**. Revision: **1**. Generated: 2026-12-13T17:24:49+00:00.
+Target firmware: **23.6.0**. Revision: **2**. Generated: 2026-12-13T17:25:02+00:00.
 
 ## Release notes
 
