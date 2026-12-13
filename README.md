@@ -1,7 +1,7 @@
 # SCCM Setup FW23.6.0 R1
 
 Curated Nintendo Switch SD card setup from [So-Cal Console Modding](https://socalconsolemodding.com).
-Target firmware: **23.6.0**. Revision: **1**. Generated: 2026-12-13T17:24:08+00:00.
+Target firmware: **23.6.0**. Revision: **1**. Generated: 2026-12-13T17:24:49+00:00.
 
 ## Release notes
 
@@ -13,16 +13,16 @@ update for 23.6.0
 
 | App | Version | Source |
 |---|---|---|
-| Atmosphere | `1.12.2` | [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) |
-| Hekate | `v6.5.5` | [CTCaer/hekate](https://github.com/CTCaer/hekate) |
+| Atmosphere | `1.12.3` | [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) |
+| Hekate | `v6.5.6` | [CTCaer/hekate](https://github.com/CTCaer/hekate) |
 
 ### Sysmodules
 
 | App | Version | Source |
 |---|---|---|
 | emuiibo | `1.1.3` | [XorTroll/emuiibo](https://github.com/XorTroll/emuiibo) |
-| MissionControl | `v0.16.1` | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl) |
-| sys-clk | `2.0.1` | [retronx-team/sys-clk](https://github.com/retronx-team/sys-clk) |
+| MissionControl | `v0.16.2` | [ndeadly/MissionControl](https://github.com/ndeadly/MissionControl) |
+| sys-clk | `2.0.2` | [retronx-team/sys-clk](https://github.com/retronx-team/sys-clk) |
 
 ### Homebrew Apps
 
@@ -40,8 +40,8 @@ update for 23.6.0
 | NXThemes Installer | `nxt-3.0.2` | [exelix11/SwitchThemeInjector](https://github.com/exelix11/SwitchThemeInjector) |
 | Reboot to Payload | `v1.3.2` | [Hartie95/fastCFWswitch](https://github.com/Hartie95/fastCFWswitch) |
 | SimpleModManager | `2.1.4` | [nadrino/SimpleModManager](https://github.com/nadrino/SimpleModManager) |
-| Sphaira | `1.0.9` | [ITotalJustice/sphaira](https://github.com/ITotalJustice/sphaira) |
-| Themezer | `3.3.1` | [suchmememanyskill/themezer-nx](https://github.com/suchmememanyskill/themezer-nx) |
+| Sphaira | `1.1.3` | [ITotalJustice/sphaira](https://github.com/ITotalJustice/sphaira) |
+| Themezer | `v4.0.0` | [suchmememanyskill/themezer-nx](https://github.com/suchmememanyskill/themezer-nx) |
 
 ### Overlays
 
@@ -52,7 +52,7 @@ update for 23.6.0
 | QuickNTP | `1.6.0` | [nedex/QuickNTP](https://github.com/nedex/QuickNTP) |
 | Status Monitor Overlay | `v1.4.1+r5` | [ppkantorski/Status-Monitor-Overlay](https://github.com/ppkantorski/Status-Monitor-Overlay) |
 | Tesla Menu (ovlloader) | `v1.0.7` | [WerWolv/nx-ovlloader](https://github.com/WerWolv/nx-ovlloader) |
-| Ultrahand | `v2.5.4` | [ppkantorski/Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) |
+| Ultrahand | `v2.6.5` | [ppkantorski/Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) |
 
 ### Bootloader Payloads
 

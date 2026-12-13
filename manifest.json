@@ -3,7 +3,7 @@
   "setup_version": "FW23.6.0 R1",
   "target_firmware": "23.6.0",
   "revision": 1,
-  "generated_at": "2026-12-13T17:24:08+00:00",
+  "generated_at": "2026-12-13T17:24:49+00:00",
   "release_note": "update for 23.6.0",
   "apps": [
     {
@@ -11,8 +11,8 @@
       "name": "Atmosphere",
       "repo": "Atmosphere-NX/Atmosphere",
       "category": "cfw",
-      "version": "1.12.2",
-      "release_date": "2026-11-11",
+      "version": "1.12.3",
+      "release_date": "2026-12-11",
       "files": [
         "atmosphere/config_templates/exosphere.ini",
         "atmosphere/config_templates/override_config.ini",
@@ -28,7 +28,7 @@
         "switch/haze.nro",
         "switch/reboot_to_payload.nro"
       ],
-      "size_bytes": 13512904,
+      "size_bytes": 13513092,
       "repo_url": "https://github.com/Atmosphere-NX/Atmosphere",
       "hidden": false
     },
@@ -37,8 +37,8 @@
       "name": "Hekate",
       "repo": "CTCaer/hekate",
       "category": "cfw",
-      "version": "v6.5.5",
-      "release_date": "2026-11-11",
+      "version": "v6.5.6",
+      "release_date": "2026-12-13",
       "files": [
         "bootloader/res/icon_payload.bmp",
         "bootloader/res/icon_switch.bmp",
@@ -57,7 +57,7 @@
         "bootloader/update.bin",
         "payload.bin"
       ],
-      "size_bytes": 2398625,
+      "size_bytes": 2398769,
       "repo_url": "https://github.com/CTCaer/hekate",
       "hidden": false
     },
@@ -69,9 +69,52 @@
       "version": "beta108.4c",
       "release_date": "2026-06-17",
       "files": [
-        "switch/breeze/Breeze.nro"
+        "atmosphere/contents/420000000000000D/exefs.nsp",
+        "atmosphere/contents/420000000000000D/toolbox.json",
+        "atmosphere/contents/420000000000000F/exefs.nsp",
+        "atmosphere/contents/420000000000000F/toolbox.json",
+        "atmosphere/contents/420000000000012B/exefs.nsp",
+        "atmosphere/contents/420000000000012B/toolbox.json",
+        "config/sys-ftpd-10k/config.ini",
+        "switch/breeze/.Breeze.nro.star",
+        "switch/breeze/054e4f4558454000_18.zip",
+        "switch/breeze/Breeze.nro",
+        "switch/breeze/UE.focus",
+        "switch/breeze/alt_color.ini.template",
+        "switch/breeze/asm.txt",
+        "switch/breeze/asm0.txt",
+        "switch/breeze/asm1.txt",
+        "switch/breeze/cheat_url_txt.template",
+        "switch/breeze/class field.focus",
+        "switch/breeze/config.ini.template",
+        "switch/breeze/configs.zip",
+        "switch/breeze/default.focus",
+        "switch/breeze/eazy_mode_buttons.default",
+        "switch/breeze/gen2_19.zip",
+        "switch/breeze/gold 1M others 1000.txt",
+        "switch/breeze/hbl.nsp",
+        "switch/breeze/hbmenu.nro",
+        "switch/breeze/nitro.txt",
+        "switch/breeze/override_config.zip",
+        "switch/breeze/profile.zip",
+        "switch/breeze/profile_18.zip",
+        "switch/breeze/profile_arm32.zip",
+        "switch/breeze/profile_arm32_18.zip",
+        "switch/breeze/profile_hbl.zip",
+        "switch/breeze/profile_hbl_18.zip",
+        "switch/breeze/profilehbm.zip",
+        "switch/breeze/qlaunch.zip",
+        "switch/breeze/reeze/Breeze.nro",
+        "switch/breeze/reeze/Breezehelper.nro",
+        "switch/breeze/reeze/ftpexe.nro",
+        "switch/breeze/reeze/hbmenu.nro",
+        "switch/breeze/reeze/switch_il2cpp_metadata.nro",
+        "switch/breeze/setptr.txt",
+        "switch/breeze/simple cheat.focus",
+        "switch/breeze/x30.txt",
+        "switch/reboot_to_hekate.nro"
       ],
-      "size_bytes": 5914074,
+      "size_bytes": 21412726,
       "repo_url": "https://github.com/tomvita/Breeze-Beta",
       "hidden": false
     },
@@ -120,7 +163,7 @@
         "switch/DBI_RU/DBI.nro",
         "switch/DBI_RU/dbi.config"
       ],
-      "size_bytes": 16165958,
+      "size_bytes": 16665670,
       "repo_url": "https://github.com/rashevskyv/dbi",
       "hidden": false
     },
@@ -216,9 +259,10 @@
       "version": "v1.3.2",
       "release_date": "2025-11-15",
       "files": [
-        "switch/reboot_to_payload.nro"
+        "config/fastCFWSwitch/config.ini",
+        "switch/.overlays/fastCFWswitch.ovl"
       ],
-      "size_bytes": 225189,
+      "size_bytes": 787253,
       "repo_url": "https://github.com/Hartie95/fastCFWswitch",
       "hidden": false
     },
@@ -241,12 +285,13 @@
       "name": "Sphaira",
       "repo": "ITotalJustice/sphaira",
       "category": "nro",
-      "version": "1.0.9",
-      "release_date": "2026-11-01",
+      "version": "1.1.3",
+      "release_date": "2026-12-11",
       "files": [
+        "nx2/switch/sphaira/sphaira.nro",
         "switch/sphaira/sphaira.nro"
       ],
-      "size_bytes": 5531909,
+      "size_bytes": 10430802,
       "repo_url": "https://github.com/ITotalJustice/sphaira",
       "hidden": false
     },
@@ -255,12 +300,12 @@
       "name": "Themezer",
       "repo": "suchmememanyskill/themezer-nx",
       "category": "nro",
-      "version": "3.3.1",
-      "release_date": "2026-10-04",
+      "version": "v4.0.0",
+      "release_date": "2026-12-02",
       "files": [
         "switch/ThemezerNX/themezer-nx.nro"
       ],
-      "size_bytes": 9730240,
+      "size_bytes": 16388012,
       "repo_url": "https://github.com/suchmememanyskill/themezer-nx",
       "hidden": false
     },
@@ -342,12 +387,12 @@
       "name": "Ultrahand",
       "repo": "ppkantorski/Ultrahand-Overlay",
       "category": "ovl",
-      "version": "v2.5.4",
-      "release_date": "2026-11-08",
+      "version": "v2.6.5",
+      "release_date": "2026-12-06",
       "files": [
         "switch/.overlays/ovlmenu.ovl"
       ],
-      "size_bytes": 1077308,
+      "size_bytes": 1175612,
       "repo_url": "https://github.com/ppkantorski/Ultrahand-Overlay",
       "hidden": false
     },
@@ -411,8 +456,8 @@
       "name": "MissionControl",
       "repo": "ndeadly/MissionControl",
       "category": "sys",
-      "version": "v0.16.1",
-      "release_date": "2026-11-11",
+      "version": "v0.16.2",
+      "release_date": "2026-12-11",
       "files": [
         "atmosphere/contents/010000000000bd00/exefs.nsp",
         "atmosphere/contents/010000000000bd00/flags/boot2.flag",
@@ -511,7 +556,7 @@
         "atmosphere/exefs_patches/hid_patches/FA528960A4ED9B4C408D2667BFE7C8BCD80E1FE2.ips",
         "config/MissionControl/missioncontrol.ini.template"
       ],
-      "size_bytes": 229020,
+      "size_bytes": 229153,
       "repo_url": "https://github.com/ndeadly/MissionControl",
       "hidden": false
     },
@@ -520,13 +565,17 @@
       "name": "sys-clk",
       "repo": "retronx-team/sys-clk",
       "category": "sys",
-      "version": "2.0.1",
-      "release_date": "2024-10-14",
+      "version": "2.0.2",
+      "release_date": "2026-11-29",
       "files": [
+        "README.md",
         "atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
-        "atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
+        "atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag",
+        "config/sys-clk/config.ini.template",
+        "switch/.overlays/sys-clk-overlay.ovl",
+        "switch/sys-clk-manager.nro"
       ],
-      "size_bytes": 173787,
+      "size_bytes": 8158707,
       "repo_url": "https://github.com/retronx-team/sys-clk",
       "hidden": false
     },
@@ -749,6 +798,7 @@
     ".git/objects/55/ba5508b1c2a87a59cd5ca042647a051d9221f7",
     ".git/objects/57/7a046ceb82dea7cf4c21cea75b61e75aae7569",
     ".git/objects/57/d00ba6a6cc86e70d9a8a60ad5cffb686e868f3",
+    ".git/objects/58/0a2075152bc49ee4ad93afa4955790dd8cb6da",
     ".git/objects/59/a3bd6aabf0c97e0a32d06d24b4af0908ae7587",
     ".git/objects/59/d2ea99c016378516c96e4719afec33c08b5377",
     ".git/objects/5a/08a7508311e46f86a73c34879a66b0186aebb4",
@@ -801,6 +851,7 @@
     ".git/objects/6e/257a9a1cd056a517c6d8cc663f7540cbda8a96",
     ".git/objects/6e/926a40691ce313947d36fe4cae225995ce3ccb",
     ".git/objects/6e/e2ec2ae534606c5a2e58cd696c039116a0a66c",
+    ".git/objects/6f/1009ea6d01b9fbb6f49aa3c2a1714e45221bd6",
     ".git/objects/6f/825df78c14320853513a02d361f0114fab2715",
     ".git/objects/6f/c5e9800ca6fcff6aa2c780b7735b3b22da17a4",
     ".git/objects/6f/ef9c51d98ec2e2033696445b4918a60d09fde8",
@@ -893,6 +944,7 @@
     ".git/objects/99/e3f2d1513314242580d2efa661c4242edab28f",
     ".git/objects/9a/3491c8b0676a85bf02e0244f011f939067a214",
     ".git/objects/9a/4c92575c1d59b786b8ec70994e43c8e8b3f826",
+    ".git/objects/9a/4fe64418b6bd531af117cc97c79e02839c60f4",
     ".git/objects/9a/954b04e5aa07dadc7aaaa0c12cccd37bc11089",
     ".git/objects/9b/29dd559d9af4d7dbe7c5f53f73422cdcb98964",
     ".git/objects/9b/3fe5581d63ecd9e9b5ebdcef71e5035cf3e3c6",
@@ -952,6 +1004,7 @@
     ".git/objects/ad/9d5133084fdf2623f1100c028ea3f70aa08832",
     ".git/objects/ae/1bc7a4f26a9e819d980dee714e9f8ef5a78228",
     ".git/objects/ae/6e18a5d12b7d37928040b6431b19ad94c3b7f9",
+    ".git/objects/ae/ca0af70b6af5bb758302dc6ef3939bbfe6e2ef",
     ".git/objects/af/88ba02c27223ea2b107a5a5c117f5a7e426599",
     ".git/objects/af/a155e5dce3fdb9f12c2af4e6285cb2b4e51bd4",
     ".git/objects/b0/30e45e9e9f47b3e6fba8c51c64ad19cf2b672e",
@@ -990,6 +1043,7 @@
     ".git/objects/c1/a911847a96592ad12cbbf42ffb40da1bcc04bf",
     ".git/objects/c2/0aed02b40128588d651d4d92b517b9a5e7f2e8",
     ".git/objects/c2/9390f328602ef456152c3a7e4da648c50b4cc1",
+    ".git/objects/c3/3987434be3b65e1ff6a6198f627f6b25d0fe9d",
     ".git/objects/c3/4a0b6c39b68fe6d5baa40aec6c563f4ea0d124",
     ".git/objects/c3/53d01e6a8b562eaf09dce645a9bbb7e7c0d883",
     ".git/objects/c3/5e809f4307aa455e58943b4321951965b729bb",
@@ -1059,6 +1113,7 @@
     ".git/objects/df/0d0a67c97474921af23504f98ad752465e1d3e",
     ".git/objects/e2/1ac648ef99aeb6124f9753c8c35bb62de37ea1",
     ".git/objects/e2/27f45eec8e507bc867b939c884873f80f29a1d",
+    ".git/objects/e2/43b9fac9145db53d6598b1d8b2230f885a87c0",
     ".git/objects/e2/6bd573823bc6e1f27a5cd52db5f137e029aa08",
     ".git/objects/e2/8c9a36c92212e23585ef27e55a0dd35e6fec0d",
     ".git/objects/e2/c04489b80b1853b0a5619bccedb2f7b07624bf",
@@ -1066,6 +1121,7 @@
     ".git/objects/e3/c76d7991a0cc4dd74999f3ce5ac309708c8b40",
     ".git/objects/e4/2e3a2f21f1bc0d511af62c3d49e45c0be604d2",
     ".git/objects/e4/5304107cb70762a0455ac904447886a95bcc52",
+    ".git/objects/e5/c38c6b44e848652ca2d6a3a031db81e428614d",
     ".git/objects/e5/cea422a263311904d48d8c67ea0cbe38ec74f8",
     ".git/objects/e5/e9ac9febf1d7ca4c6927bdee58cb74a59fef9c",
     ".git/objects/e5/ece79c08f57b34dd147a2aef13a56d53057db9",
@@ -1117,6 +1173,7 @@
     ".git/objects/f9/d098d658f107919df25042fe9f13304d642bbf",
     ".git/objects/f9/dcfcd58c2e3fbbf597adb991eba3c7b7f25498",
     ".git/objects/fa/29834580adf0f8983c4fb4243bdbf16e75acba",
+    ".git/objects/fa/88087c629e6566fd0914ab022718a035667eb5",
     ".git/objects/fb/a91e05092feabd07ef73c37bd83438c04036d0",
     ".git/objects/fb/ec9038e1c9c3223da024e76d1333f395da5351",
     ".git/objects/fc/436980eba6570992edb26f82c2057c046436cd",
@@ -1170,6 +1227,7 @@
     ".git/refs/tags/FW23.5.0-R1",
     ".git/refs/tags/FW23.5.0-R2",
     ".git/refs/tags/FW23.5.0-R4",
+    ".git/refs/tags/FW23.6.0-R1",
     ".gitignore",
     "AAA-NSPS/DBI English [01f394532d0e0000].nsp",
     "AAA-NSPS/aaa-nx-hbmenu [0156f6cc23220000].nsp",
@@ -1809,8 +1867,8 @@
     "update.bin"
   ],
   "scan_stats": {
-    "total_files_on_disk": 4226,
-    "included_files": 1434,
+    "total_files_on_disk": 4235,
+    "included_files": 1443,
     "excluded_files": 2792,
     "excluded_by_category": {
       "os-cruft": 5,
@@ -1842,6 +1900,6 @@
       "atmosphere/erpt_reports/3e55896d-ed88-be4e-54ac-0f248f4654d5"
     ],
     "detected_apps": 28,
-    "untagged_files": 1258
+    "untagged_files": 1267
   }
 }
